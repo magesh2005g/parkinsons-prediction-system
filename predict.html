@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h1>🧠 Parkinson Risk Check</h1>
+
+<form method="POST">
+
+    <label>Age</label><br>
+    <input type="number" name="age" required><br><br>
+
+    <label>Do you have hand tremors?</label><br>
+    <select name="tremor">
+        <option value="1">Yes</option>
+        <option value="0">No</option>
+    </select><br><br>
+
+    <label>Do you have muscle stiffness?</label><br>
+    <select name="rigidity">
+        <option value="1">Yes</option>
+        <option value="0">No</option>
+    </select><br><br>
+
+    <label>Do you have balance problems?</label><br>
+    <select name="balance">
+        <option value="1">Yes</option>
+        <option value="0">No</option>
+    </select><br><br>
+
+    <label>Do you have sleep issues?</label><br>
+    <select name="sleep">
+        <option value="1">Yes</option>
+        <option value="0">No</option>
+    </select><br><br>
+
+    <button type="submit">Predict</button>
+
+</form>
+
+{% if result %}
+    <h2>{{ result }}</h2>
+{% endif %}
+
+{% if report %}
+    <a href="/download/{{ report }}"><button>⬇ Download Report</button></a>
+{% endif %}
+
+<a href="/"><button>⬅ Back</button></a>
+
+</body>
+</html>

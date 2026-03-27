@@ -1,0 +1,46 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+    color: white;
+    text-align: center;
+}
+
+.hero {
+    padding: 80px;
+}
+
+button {
+    padding: 12px 20px;
+    margin: 10px;
+    border-radius: 8px;
+    border: none;
+    background: #00c6ff;
+    color: black;
+    font-weight: bold;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    margin: 20px;
+}
+
+.card {
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.blue { background: #007bff; }
+.green { background: #28a745; }
+.red { background: #dc3545; }
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+img {
+    width: 100%;
+}

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h1>📊 Dashboard</h1>
+<p>Last Updated: {{ time }}</p>
+
+<div class="stats">
+    <div class="card blue">Total: {{ total }}</div>
+    <div class="card green">Healthy: {{ healthy }}</div>
+    <div class="card red">Parkinson: {{ diseased }}</div>
+</div>
+
+<div class="grid">
+    <img src="{{ url_for('static', filename='bar.png') }}">
+    <img src="{{ url_for('static', filename='pie.png') }}">
+    <img src="{{ url_for('static', filename='hist.png') }}">
+    <img src="{{ url_for('static', filename='heatmap.png') }}">
+</div>
+
+<a href="/"><button>⬅ Back</button></a>
+
+</body>
+</html>
